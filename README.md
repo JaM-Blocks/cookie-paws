@@ -1,2 +1,8 @@
-# cookie-paws
-JaM Blocks · Cookie Paws
+# Лапки за печеньку
+
+Two players share a screen. Choose a paw each. Tap when a cookie appears and avoid bombs. First to five wins.
+
+Static browser game. Open dist/index.html or run
+`python3 -m http.server 8000 --directory dist` and visit http://localhost:8000.
+Use the controls shown in the game. Run `node tests/files.mjs` to verify the release.
+Netlify publishes dist/ from main without a build command.
