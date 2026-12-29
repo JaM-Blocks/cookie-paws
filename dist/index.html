@@ -28,7 +28,7 @@ header{gap:6px}#sound{min-width:44px;padding:0;font-size:21px}#reset{white-space
 #scene.final #go{top:auto;bottom:4%;font-size:clamp(16px,3.8vmin,27px);padding:0 14px}
 @media(prefers-reduced-motion:reduce){#party i{animation:none;top:var(--rest)}#gold,#lip,.stream{animation:none}}
 </style>
-<main><header><button id="sound" aria-label="Звук" aria-pressed="true">🔊</button><h1>Лапки за печеньку <small>v1.5.1</small></h1><button id="reset">↻ Сначала</button></header>
+<main><header><button id="sound" aria-label="Звук" aria-pressed="true">🔊</button><h1>Лапки за печеньку <small>v1.6.0</small></h1><button id="reset">↻ Сначала</button></header>
 <section><b>Диез <strong>0</strong></b><span>До 5 очков</span><b>Рыжик <strong>0</strong></b></section>
 <div id="scene"><svg viewBox="0 0 800 430" xmlns="http://www.w3.org/2000/svg" stroke="#432938" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" overflow="visible">
 <defs><pattern id="cloth" width="72" height="72" patternUnits="userSpaceOnUse"><rect width="72" height="72" fill="#ffead2"/><path d="M0 18H72M18 0V72" stroke="#ee7660" stroke-opacity=".33" stroke-width="36"/></pattern>
@@ -95,6 +95,12 @@ header{gap:6px}#sound{min-width:44px;padding:0;font-size:21px}#reset{white-space
 <div id="msg" aria-live="polite">Кто быстрее?</div>
 <div id="hint">🍪 Хватай! +1　 💣 Не трогай! −1</div>
 <footer><button>🐾 Диез</button><button>🐾 Рыжик</button></footer></main>
+
+<link rel="stylesheet" href="jam.css">
+<link rel="stylesheet" href="game-ui.css">
+<script src="jam.js"></script>
+<script src="game-ui.js"></script>
+<script src="messages.js"></script>
 <script>
 const $=s=>document.querySelector(s),go=$('#go'),msg=$('#msg'),thing=$('#thing'),scores=document.querySelectorAll('strong'),names=['Диез','Рыжик'];
 $('#arms').innerHTML=['#424159','#ff9a42'].map((c,i)=>'<g color="'+c+'" transform="'+(i?'translate(800) scale(-1 1)':'translate(0)')+'"><use href="#paw" x="81" y="302"/><path class="reach" d="M198 315L198 315" stroke="currentColor" stroke-width="49"/><g class="arm"><use href="#paw" x="202" y="315"/></g></g>').join('');

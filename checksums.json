@@ -1,4 +1,9 @@
 {
-  "dist/index.html": "ad0be62108770435f26277c7be7fc05ec54698d013c34c76d7ffea1626dc1e7e",
-  "dist/jam-deploy.json": "414dbbe4d22f6e62e8724434f4401d93e639ea0653cee23ba34edd7bd17da661"
+  "dist/game-ui.css": "85a42cec1427117682cf449792e61dc38c817b2f5b183b7666cc619df7cd9db6",
+  "dist/game-ui.js": "1e2c498564fef072efaad93190f8c0f1a6cf1eb27238fe19da732fc25dd02fd6",
+  "dist/index.html": "3364c493f1b6fc586781cf0d78a81987965fb0dedee4c6e6780c6ec0debef66b",
+  "dist/jam.css": "48379af799c2016c072faf4888023dc04fafccd3538a2be3430a1e55f29d7dc3",
+  "dist/jam.js": "6fc39646e015f415695308d20c56992136e1646e07f0896d719d4b9c3e271587",
+  "dist/messages.js": "a78dad5e672e00e2da27c8ee4d06b9f20152cf8963bcfe90dc22c9c4183ebf42",
+  "dist/jam-deploy.json": "8bfc49f05fb06537b95bc6e397f20b94c79f8b6cf0739c6763d8d61d50c61fcf"
 }
